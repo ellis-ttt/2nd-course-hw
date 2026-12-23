@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сайт с мини-играми</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <section class="welcome">
+      <div class="container welcome__content">
+        <h1 class="welcome__title">Добро пожаловать<br>на мой сайт мини-игр</h1>
+        <p class="welcome__description">
+          Тебе предстоит пройти несколько увлекательных игр.<br>
+          Если готов, нажимай <strong>«Поехали!»</strong> и <strong>приступай</strong>.
+        </p>
+        <a class="welcome__link" href="#about">Поехали!</a>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container">
+        <h2 class="about__title">Об играх</h2>
+        <p class="about__description">
+          В моей коллекции представлено 6 игр на разные темы.<br>
+          Игры несложные — в них может поиграть каждый.<br>
+          Все игры доступны для пользования.
+        </p>
+
+        <div class="about__cards">
+          <div class="about__column">
+            <a class="game-card" id="guess-number" href="#guess-number">
+              <img class="game-card__cover" src="images/guess-number.webp" alt="">
+              <div class="game-card__content">
+                <span class="game-card__number">Игра №&nbsp;1</span>
+                <h3 class="game-card__title">Угадай число</h3>
+              </div>
+            </a>
+
+            <a class="game-card" id="rock-paper-scissors" href="#rock-paper-scissors">
+              <img class="game-card__cover" src="images/rock-paper-scissors.webp" alt="">
+              <div class="game-card__content">
+                <span class="game-card__number">Игра №&nbsp;4</span>
+                <h3 class="game-card__title">Камень, ножницы,<br>бумага</h3>
+              </div>
+            </a>
+          </div>
+
+          <div class="about__column">
+            <a class="game-card" id="arithmetic" href="#arithmetic">
+              <img class="game-card__cover" src="images/arithmetic.webp" alt="">
+              <div class="game-card__content">
+                <span class="game-card__number">Игра №&nbsp;2</span>
+                <h3 class="game-card__title">Простая арифметика</h3>
+              </div>
+            </a>
+
+            <a class="game-card" id="quiz" href="#quiz">
+              <img class="game-card__cover" src="images/quiz.webp" alt="">
+              <div class="game-card__content">
+                <span class="game-card__number">Игра №&nbsp;5</span>
+                <h3 class="game-card__title">Простая викторина</h3>
+              </div>
+            </a>
+          </div>
+
+          <div class="about__column">
+            <a class="game-card" id="reverse-text" href="#reverse-text">
+              <img class="game-card__cover" src="images/reverse-text.webp" alt="">
+              <div class="game-card__content">
+                <span class="game-card__number">Игра №&nbsp;3</span>
+                <h3 class="game-card__title">Переверни текст</h3>
+              </div>
+            </a>
+
+            <a class="game-card" id="random-colors" href="#random-colors">
+              <img class="game-card__cover" src="images/random-colors.webp" alt="">
+              <div class="game-card__content">
+                <span class="game-card__number">Игра №&nbsp;6</span>
+                <h3 class="game-card__title">Генератор случайных цветов</h3>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
