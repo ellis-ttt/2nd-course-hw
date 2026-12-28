@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 325 271">
+  <defs>
+    <rect id="tile" width="86" height="86" rx="17"/>
+  </defs>
+  <rect width="325" height="271" fill="#271b58"/>
+  <g transform="rotate(10)">
+    <use href="#tile" x="-2" y="-81" fill="#d9b7ff"/>
+    <use href="#tile" x="91" y="-81" fill="#1ea46c"/>
+    <use href="#tile" x="184" y="-81" fill="#565eef"/>
+    <use href="#tile" x="277" y="-81" fill="#00c0ff"/>
+    <use href="#tile" x="-2" y="12" fill="#f15050"/>
+    <use href="#tile" x="91" y="12" fill="#ffc700"/>
+    <use href="#tile" x="184" y="12" fill="#99d200"/>
+    <use href="#tile" x="277" y="12" fill="#ad61fe"/>
+    <use href="#tile" x="-2" y="105" fill="#565eef"/>
+    <use href="#tile" x="91" y="105" fill="#00c0ff"/>
+    <use href="#tile" x="184" y="105" fill="#ff6e00"/>
+    <use href="#tile" x="277" y="105" fill="#1ea46c"/>
+    <use href="#tile" x="-2" y="198" fill="#ad61fe"/>
+    <use href="#tile" x="91" y="198" fill="#99d200"/>
+    <use href="#tile" x="184" y="198" fill="#ffc700"/>
+    <use href="#tile" x="277" y="198" fill="#d9b7ff"/>
+  </g>
+</svg>

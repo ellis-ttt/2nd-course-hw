@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сайт с мини-играми</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <section class="welcome">
+      <div class="container welcome__content">
+        <h1 class="welcome__title">Добро пожаловать<br> на мой сайт мини-игр</h1>
+        <p class="welcome__description">
+          Тебе предстоит пройти несколько увлекательных игр.<br>
+          Если готов, нажимай <strong>«Поехали!»</strong> и <strong>приступай</strong>.
+        </p>
+        <a class="welcome__link" href="#about">Поехали!</a>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container">
+        <h2 class="about__title">
+          <span class="about__title-desktop">Об играх</span>
+          <span class="about__title-phone">Мини-игры</span>
+        </h2>
+        <p class="about__description">
+          В моей коллекции представлено 6 игр на разные темы.<br>
+          Игры несложные — в них может поиграть каждый.<br>
+          Все игры доступны для пользования.
+        </p>
+
+        <div class="about__cards">
+          <div class="about__column">
+            <a class="game-card" href="#guess-number">
+              <img class="game-card__cover" src="images/guess-number.svg" alt="">
+              <div class="game-card__content">
+                <span class="game-card__number">Игра №&nbsp;1</span>
+                <h3 class="game-card__title">Угадай число</h3>
+              </div>
+            </a>
+
+            <a class="game-card" href="#rock-paper-scissors">
+              <div class="game-card__cover fist-cover" aria-hidden="true"></div>
+              <div class="game-card__content">
+                <span class="game-card__number">Игра №&nbsp;4</span>
+                <h3 class="game-card__title">Камень, ножницы,<br>бумага</h3>
+              </div>
+            </a>
+          </div>
+
+          <div class="about__column">
+            <a class="game-card" href="#arithmetic">
+              <img class="game-card__cover" src="images/arithmetic.svg" alt="">
+              <div class="game-card__content">
+                <span class="game-card__number">Игра №&nbsp;2</span>
+                <h3 class="game-card__title">Простая арифметика</h3>
+              </div>
+            </a>
+
+            <a class="game-card" href="#quiz">
+              <img class="game-card__cover" src="images/quiz.svg" alt="">
+              <div class="game-card__content">
+                <span class="game-card__number">Игра №&nbsp;5</span>
+                <h3 class="game-card__title">Простая викторина</h3>
+              </div>
+            </a>
+          </div>
+
+          <div class="about__column">
+            <a class="game-card" href="#reverse-text">
+              <img class="game-card__cover" src="images/reverse-text.svg" alt="">
+              <div class="game-card__content">
+                <span class="game-card__number">Игра №&nbsp;3</span>
+                <h3 class="game-card__title">Переверни текст</h3>
+              </div>
+            </a>
+
+            <a class="game-card" href="#random-colors">
+              <img class="game-card__cover" src="images/random-colors.svg" alt="">
+              <div class="game-card__content">
+                <span class="game-card__number">Игра №&nbsp;6</span>
+                <h3 class="game-card__title">Генератор случайных цветов</h3>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mini-games">
+      <div class="container">
+        <h2 class="mini-games__title">Мини-игры</h2>
+
+        <div class="mini-games__list">
+          <article class="mini-game" id="guess-number">
+            <div class="mini-game__content">
+              <h3 class="mini-game__title">Угадай число</h3>
+              <p class="mini-game__description">Попробуй угадать случайное<br> число от 1 до 100.</p>
+              <button class="mini-game__button" type="button">Играть!</button>
+            </div>
+            <img class="mini-game__cover" src="images/guess-number.svg" alt="">
+          </article>
+
+          <article class="mini-game" id="arithmetic">
+            <div class="mini-game__content">
+              <h3 class="mini-game__title">Простая<br> арифметика</h3>
+              <p class="mini-game__description">Попробуй решить простые<br> арифметические задачи.</p>
+              <button class="mini-game__button" type="button">Играть!</button>
+            </div>
+            <img class="mini-game__cover" src="images/arithmetic.svg" alt="">
+          </article>
+
+          <article class="mini-game" id="reverse-text">
+            <div class="mini-game__content">
+              <h3 class="mini-game__title">Переверни текст</h3>
+              <p class="mini-game__description">Попробуй ввести текст, который<br> будет перевернут.</p>
+              <button class="mini-game__button" type="button">Играть!</button>
+            </div>
+            <img class="mini-game__cover" src="images/reverse-text.svg" alt="">
+          </article>
+
+          <article class="mini-game" id="rock-paper-scissors">
+            <div class="mini-game__content">
+              <h3 class="mini-game__title">Камень,<br> ножницы,<br> бумага</h3>
+              <p class="mini-game__description">Сыграй в популярную игру<br> против компьютера.</p>
+              <button class="mini-game__button" type="button">Играть!</button>
+            </div>
+            <div class="mini-game__cover fist-cover" aria-hidden="true"></div>
+          </article>
+
+          <article class="mini-game" id="quiz">
+            <div class="mini-game__content">
+              <h3 class="mini-game__title">Простая<br> викторина</h3>
+              <p class="mini-game__description">Отвечай на вопросы викторины<br> с вариантами ответов.</p>
+              <button class="mini-game__button" type="button">Играть!</button>
+            </div>
+            <img class="mini-game__cover" src="images/quiz.svg" alt="">
+          </article>
+
+          <article class="mini-game" id="random-colors">
+            <div class="mini-game__content">
+              <h3 class="mini-game__title">Генератор<br> случайных<br> цветов</h3>
+              <p class="mini-game__description">Игра, в которой при клике на кнопку<br> фон страницы меняется на случайный.</p>
+              <button class="mini-game__button" type="button">Играть!</button>
+            </div>
+            <img class="mini-game__cover" src="images/random-colors.svg" alt="">
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Все права защищены.</p>
+  </footer>
+</body>
+</html>
